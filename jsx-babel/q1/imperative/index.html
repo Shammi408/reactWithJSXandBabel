@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imperative Approach</title>
+</head>
+<body>
+    <main id="root" >
+        <h1>Imperative Approach Example</h1>
+    </main>
+    <script>
+        const para = document.createElement('p');
+        para.innerText = "This is being added dynamically by DOM manipulation.";
+        // para.textContent = "This is being added Dynamically.";
+        
+        const root = document.getElementById('root');
+        root.appendChild(para);
+
+        
+    </script>
+</body>
+</html>
